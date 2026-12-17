@@ -1,0 +1,21 @@
+.home{
+    background-image: url('../assets/Dslr\ image.avif');
+     min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding:100px
+
+}
+.main{
+    font-size: 40px;
+    color:white
+}
+.sub{
+    font-size: 20px;
+    color:#8b7d67;
+}

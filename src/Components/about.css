@@ -1,0 +1,45 @@
+.about {
+    min-height: 100vh;
+    background-image: url('../assets/Dslr\ image.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    color: white;
+}
+
+.about-content {
+    max-width: 800px;
+    text-align: left;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.about-content h1 {
+    font-size: 45px;
+    color: #D6B98C;
+    margin-bottom: 25px;
+}
+
+.about-content h2 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    color: #D6B98C;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
